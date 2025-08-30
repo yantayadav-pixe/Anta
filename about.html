@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us - NGO</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet"/>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #1f2b3a;
+    }
+    .navbar-brand, .nav-link {
+      color: #fff !important;
+    }
+
+    /* Hero Section */
+    .hero-section {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('hero.jpg') center/cover no-repeat;
+      color: #fff;
+      padding: 100px 0;
+      text-align: center;
+    }
+    .hero-section h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+    }
+
+    /* Focus Areas */
+    .icon-box {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      background: #ffffff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin: 15px;
+      padding: 15px;
+      transition: transform 0.3s ease;
+    }
+    .icon-box:hover {
+      transform: scale(1.05);
+    }
+    .icon-box img {
+      width: 150px;
+      height: 150px;
+      /* margin-bottom: 10px; */
+    }
+
+    .section-alt {
+      background-color: #f9f9f9;
+      padding: 60px 0;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #1f2b3a;
+      color: #fff;
+      padding: 50px 0 20px;
+    }
+    footer a {
+      color: #ddd;
+      text-decoration: none;
+    }
+    .social-icons img {
+      width: 28px;
+      margin-right: 10px;
+      transition: transform 0.3s;
+    }
+    .social-icons img:hover {
+      transform: scale(1.2);
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="logo2.jpg" alt="NGO Logo" height="50" width="60" class="me-2">
+      NGO
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="task3.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="donate.html">Donate</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="btn btn-danger ms-2" href="#">Blog</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero-section">
+  <div class="container">
+    <h1>Real Work. Real Change.</h1>
+    <p class="lead">Creating opportunities through education, health, and empowerment.</p>
+  </div>
+</section>
+
+<!-- Focus Areas -->
+<section class="py-5 text-center">
+  <div class="container">
+    <h2 class="mb-4">Our Focus Areas</h2>
+    <div class="d-flex flex-wrap justify-content-center">
+      <div class="icon-box">
+        <img src="3-1-1024x1024.png" alt="Education">
+        <!-- <p>Education</p> -->
+      </div>
+      <div class="icon-box">
+        <img src="4-1-1024x1024.png" alt="Health">
+        <!-- <p>Health</p> -->
+      </div>
+      <div class="icon-box">
+        <img src="5-1-1024x1024.png" alt="Women Empowerment">
+        <!-- <p>Women</p> -->
+      </div>
+      <div class="icon-box">
+        <img src="6-1024x1024.png" alt="Environment">
+        <!-- <p>Environment</p> -->
+      </div>
+      <div class="icon-box">
+        <img src="7-1024x1024.png" alt="Livelihood">
+        <!-- <p>Livelihood</p> -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Lifecycle Approach -->
+<section class="section-alt">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <h2>Our Lifecycle Approach</h2>
+        <p>We believe that improving a child’s life starts by improving the environment they live in — including family health, women’s empowerment, and stable incomes.</p>
+      </div>
+      <div class="col-md-6 text-center">
+        <img src="Screenshot (9).png" alt="Lifecycle Model" class="img-fluid rounded shadow">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Social Venture & Outreach -->
+<section class="section-alt">
+  <div class="container">
+    <div class="row align-items-center mb-5">
+      <div class="col-md-6">
+        <h2>Social Venture Philanthropy</h2>
+        <p>By applying business principles to non-profit development, we help grassroots organizations become sustainable through training, accountability, and leadership.</p>
+      </div>
+      <div class="col-md-6">
+        <img src="i2.jpg" alt="Social Venture" class="img-fluid rounded shadow">
+      </div>
+    </div>
+
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <img src="i3.jpg" alt="Outreach Program" class="img-fluid rounded shadow">
+      </div>
+      <div class="col-md-6">
+        <h2>Community Outreach</h2>
+        <p>We work closely with underserved communities, identifying their challenges and co-creating solutions that lead to long-term impact in education, health, and equality.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Our Journey -->
+<section class="py-5 text-center">
+  <div class="container">
+    <h2>Our Journey</h2>
+    <p class="lead">What began with one child has grown into a national movement — driven by passion, partnership, and purpose.</p>
+    <img src="i4.jpg" alt="Journey" class="img-fluid rounded shadow mt-4">
+  </div>
+</section>
+
+<!-- Supporters Testimonials -->
+<section class="py-5 text-center bg-light">
+  <div class="container">
+    <h2>What Our Supporters Say</h2>
+    <div class="d-flex flex-wrap justify-content-center gap-4 mt-4">
+      <video width="300" controls>
+        <source src="https://cdn.pixabay.com/video/2025/07/10/290522_tiny.mp4" type="video/mp4">
+      </video>
+      <video width="300" controls>
+        <source src="https://cdn.pixabay.com/video/2022/11/17/139400-772291230_tiny.mp4" type="video/mp4">
+      </video>
+      <video width="300" controls>
+        <source src="https://cdn.pixabay.com/video/2022/11/18/139550-772542748_tiny.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-3">
+        <h5>👨‍💻 Blogs</h5>
+        <p>Stories that inspire. Impact that matters. Follow our blog to see real change unfold.</p>
+      </div>
+      <div class="col-md-3">
+        <h5>Hopeful & Visionary</h5>
+        <p>Subscribe to be part of our future-focused movement for education and equality.</p>
+        <input type="email" class="form-control mb-2" placeholder="Enter your email">
+        <button class="btn btn-sm btn-primary">Subscribe</button>
+      </div>
+      <div class="col-md-3">
+        <h5>Navigation</h5>
+        <ul class="list-unstyled">
+          <li><a href="task3.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="donate.html">Donate</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h5>Contact</h5>
+        <p><i class="bi bi-envelope-fill me-2"></i>info@morweb.org</p>
+        <p><i class="bi bi-telephone-fill me-2"></i>+403-263-1666</p>
+        <p><i class="bi bi-phone-fill me-2"></i>+123 456 890</p>
+        <div class="social-icons mt-2">
+          <a href="#"><img src="linkedin.svg" alt="LinkedIn"></a>
+          <a href="#"><img src="google.svg" alt="Google"></a>
+          <a href="#"><img src="facebook.svg" alt="Facebook"></a>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-4">
+      <small>&copy; 2025 NGO Name — Changing lives through education, care, and sustainability. All Rights Reserved.</small>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
